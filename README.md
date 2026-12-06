@@ -1,100 +1,106 @@
-# Mohamed Elsayed | Full-Stack Software Engineer
+# Mohamed Elsayed
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E40AF&height=180&section=header&text=MOHAMED%20ELSAYED&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Full-Stack%20Software%20Engineer&descSize=18&descAlignY=68" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=Mohamed%20Elsayed&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1E3A8A,100:2563EB\&height=220\&section=header\&text=Mohamed%20Elsayed\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer\&descSize=18\&descAlignY=60\&animation=fadeIn)" width="100%" alt="Mohamed Elsayed - Software Engineer | Full-Stack Developer" />
 
-<br/>
+\<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohamed-elsayed-632323374/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/mohamedelsayedy484-sys)
+\
 
-</div>
 
-## About Me
+\</div>
 
-I'm a **Full-Stack Software Engineer** with 3+ years of experience building modern, scalable, and maintainable web applications.
+---
 
-I specialize in backend development using **C#, .NET, ASP.NET Core, ASP.NET MVC, and Web APIs**, working with relational databases such as **SQL Server and PostgreSQL**.
+## 👨‍💻 About Me
 
-On the frontend, I build responsive and interactive user interfaces using **React, Next.js, JavaScript, and TypeScript**.
+I'm **Mohamed Elsayed**, a Software Engineer focused on **Full-Stack Web Development**.
 
-I'm passionate about software engineering principles, clean code, scalable architecture, and transforming ideas into reliable software solutions.
+I have studied and worked on building web applications using modern frontend and backend technologies.
 
-My goal is to build applications that are not only functional but also maintainable, efficient, and ready to grow.
+My frontend development skills include **HTML5, CSS3, JavaScript, and React**, allowing me to build responsive and interactive user interfaces.
 
-## Technical Skills
+On the backend, I work with **C#, ASP.NET Core, ASP.NET MVC, and Web APIs**, with **Microsoft SQL Server** for database management and data storage.
 
-### Backend Development
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Web API](https://img.shields.io/badge/Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+I'm passionate about problem-solving, writing clean and maintainable code, understanding software architecture, and continuously improving my software engineering skills.
+
+My goal is to build practical applications that solve real-world problems and deliver reliable user experiences.
+
+---
+
+## 🛠️ Technical Skills
 
 ### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Databases
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+\<p> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/> \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/> \</p>
 
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### Backend Development
 
-## Featured Projects
+\<p> \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" alt="C Sharp"/> \<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt=".NET"/> \<img src="[https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="ASP.NET Core"/> \<img src="[https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="ASP.NET MVC"/> \<img src="[https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="Web API"/> \</p>
+
+### Database
+
+\<p>
+\<img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="Microsoft SQL Server"/>
+\</p>
+
+### Tools & Development Environment
+
+\<p> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \<img src="[https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)" alt="Visual Studio"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/> \</p>
+
+---
+
+## 🚀 Featured Projects
 
 ### 1. First Commit
-A React application built with Vite, focusing on modern frontend development and clean project structure.
 
-**Tech Stack:** React · Vite · JavaScript · Oxlint
+A frontend application built with React and Vite, demonstrating modern frontend development and component-based architecture.
+
+**Technologies:** React · Vite · JavaScript
 
 [View Repository](https://github.com/mohamedelsayedy484-sys/first-commit)
 
 ### 2. NexaCart
-An ASP.NET MVC web application built using .NET, following an organized Visual Studio solution structure.
 
-**Tech Stack:** C# · ASP.NET MVC · .NET · HTML
+An e-commerce web application developed using ASP.NET MVC and .NET, with an organized project structure.
+
+**Technologies:** C# · .NET · ASP.NET MVC · HTML
 
 [View Repository](https://github.com/mohamedelsayedy484-sys/NexaCart)
 
-## GitHub Statistics
+---
 
-<div align="center">
+## 📊 GitHub Overview
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedelsayedy484-sys&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+\<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelsayedy484-sys&layout=compact&theme=tokyonight&hide_border=true" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=mohamedelsayedy484-sys&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mohamedelsayedy484-sys\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" width="100%"/>
 
-<br/>
+\<br/>\<br/>
 
-<img src="https://streak-stats.demolab.com?user=mohamedelsayedy484-sys&theme=tokyonight&hide_border=true" width="100%" />
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelsayedy484-sys&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelsayedy484-sys\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" width="100%"/>
 
-</div>
+\<br/>\<br/>
 
-## Connect With Me
+\<img src="[https://streak-stats.demolab.com?user=mohamedelsayedy484-sys&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mohamedelsayedy484-sys\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" width="100%"/>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Elsayed-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohamed-elsayed-632323374/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-mohamedelsayedy484--sys-181717?style=for-the-badge&logo=github)](https://github.com/mohamedelsayedy484-sys)
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 📫 Connect With Me
 
-**Building reliable software. Writing clean code. Solving real-world problems.**
+\<div align="center">
 
-</div>
+
+
+
+
+\<br/>
+
+**Software Engineer | Full-Stack Developer**
+
+*Building, Learning, and Improving Every Day.*
+
+\</div>
