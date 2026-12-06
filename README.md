@@ -85,19 +85,21 @@ An e-commerce web application developed using ASP.NET MVC and .NET.
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mohamedelsayedy484-sys&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamedelsayedy484-sys&theme=tokyonight" width="100%" alt="GitHub Profile Summary" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelsayedy484-sys&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Most Used Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedelsayedy484-sys&theme=tokyonight" width="49%" alt="GitHub Statistics" />
 
-<br/><br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedelsayedy484-sys&theme=tokyonight" width="49%" alt="Repository Languages" />
 
-<img src="https://streak-stats.demolab.com?user=mohamedelsayedy484-sys&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak" />
+</div>
+
+**Explore my contributions:** [GitHub Contribution Activity](https://github.com/mohamedelsayedy484-sys)
 
 </div>
 
